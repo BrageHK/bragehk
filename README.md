@@ -3,6 +3,4 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bragehk&label=Profile%20views&color=0e75b6&style=flat" alt="bragehk" /> </p>
 
-- 👯 Currently team lead for Cogito NTNU's [**DeepTactics-Trackmania**](https://github.com/CogitoNTNU/DeepTactics-Trackmania)
-
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=bragehk&show_icons=true&locale=en&layout=compact" alt="bragehk" /></p>
