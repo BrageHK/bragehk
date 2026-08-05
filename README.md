@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Brage</h1>
-<h3 align="center">Passionate M.C.S student at NTNU Trondheim with specialization in AI</h3>
+<h3 align="center">Software developer at Vespa.ai</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bragehk&label=Profile%20views&color=0e75b6&style=flat" alt="bragehk" /> </p>
 
