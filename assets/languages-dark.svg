@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" role="img" aria-label="Languages: Python 41%, Rust 35%, C++ 8%, Lua 7%, Shell 5%, JavaScript 2%">
+<rect x=".5" y=".5" width="839" height="111" rx="10" fill="#0d1117" stroke="#30363d"/><clipPath id="r"><rect x="24" y="28" width="792" height="12" rx="6"/></clipPath><g clip-path="url(#r)">
+<rect x="24.0" y="28" width="329.7" height="12" fill="#3572A5"/>
+<rect x="355.7" y="28" width="281.4" height="12" fill="#dea584"/>
+<rect x="639.1" y="28" width="64.5" height="12" fill="#f34b7d"/>
+<rect x="705.6" y="28" width="52.8" height="12" fill="#6f7bf7"/>
+<rect x="760.4" y="28" width="41.3" height="12" fill="#89e051"/>
+<rect x="803.7" y="28" width="10.3" height="12" fill="#f1e05a"/>
+</g><g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">
+<circle cx="29" cy="74" r="5" fill="#3572A5"/><text x="41" y="79" fill="#f0f6fc">Python <tspan fill="#9198a1">41%</tspan></text>
+<circle cx="163" cy="74" r="5" fill="#dea584"/><text x="175" y="79" fill="#f0f6fc">Rust <tspan fill="#9198a1">35%</tspan></text>
+<circle cx="297" cy="74" r="5" fill="#f34b7d"/><text x="309" y="79" fill="#f0f6fc">C++ <tspan fill="#9198a1">8%</tspan></text>
+<circle cx="431" cy="74" r="5" fill="#6f7bf7"/><text x="443" y="79" fill="#f0f6fc">Lua <tspan fill="#9198a1">7%</tspan></text>
+<circle cx="565" cy="74" r="5" fill="#89e051"/><text x="577" y="79" fill="#f0f6fc">Shell <tspan fill="#9198a1">5%</tspan></text>
+<circle cx="699" cy="74" r="5" fill="#f1e05a"/><text x="711" y="79" fill="#f0f6fc">JavaScript <tspan fill="#9198a1">2%</tspan></text>
+</g></svg>
